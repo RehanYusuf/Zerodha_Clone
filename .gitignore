@@ -4,9 +4,4 @@ node_modules/
 # Environment variables
 .env
 
-# Build files
-dist/
-build/
 
-# Logs
-*.log
